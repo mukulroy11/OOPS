@@ -3,12 +3,15 @@
 using namespace std;
 
 class Teacher {
-    //properties
+    //properties//attributes
     string name;
-    int age;
     string dept;
     string subject;
+    double salary;
 
-    changeDept();
 
+    //methods//behaviour
+    void changeDept(string newDept){
+        dept = newDept;
+    }
 };
